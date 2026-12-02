@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "stocks": {
     "1203": {
       "name": "味王",
@@ -18509,6 +18509,11 @@
     "6732": {
       "name": "昇佳電子",
       "market": "TWO",
+      "history": []
+    },
+    "2485": {
+      "name": "兆赫",
+      "market": "TW",
       "history": []
     }
   }
