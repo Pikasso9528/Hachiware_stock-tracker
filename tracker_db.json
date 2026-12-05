@@ -12769,7 +12769,7 @@
         },
         {
           "date": "2026-11-06",
-          "strength": "極弱",
+          "strength": "偏弱",
           "source": "super"
         },
         {
@@ -12799,28 +12799,73 @@
         },
         {
           "date": "2026-11-16",
-          "strength": "未更新",
-          "source": "missing"
+          "strength": "偏強",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-17",
+          "strength": "中立",
+          "source": "super"
         },
         {
           "date": "2026-11-18",
-          "strength": "未更新",
-          "source": "missing"
+          "strength": "偏弱",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-20",
+          "strength": "極弱",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-23",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-24",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-25",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-26",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-27",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-30",
+          "strength": "極強",
+          "source": "super"
         },
         {
           "date": "2026-12-01",
-          "strength": "未更新",
-          "source": "missing"
+          "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-02",
+          "strength": "極強",
+          "source": "super"
         },
         {
           "date": "2026-12-03",
-          "strength": "未更新",
-          "source": "missing"
+          "strength": "極強",
+          "source": "super"
         },
         {
           "date": "2026-12-04",
-          "strength": "未更新",
-          "source": "missing"
+          "strength": "極強",
+          "source": "super"
         }
       ],
       "pool": {
@@ -17878,111 +17923,6 @@
           "date": "2026-10-13",
           "strength": "未更新",
           "source": "missing"
-        },
-        {
-          "date": "2026-11-05",
-          "strength": "極弱",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-06",
-          "strength": "偏弱",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-09",
-          "strength": "偏弱",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-10",
-          "strength": "中立",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-11",
-          "strength": "極強",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-12",
-          "strength": "極強",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-13",
-          "strength": "極強",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-16",
-          "strength": "偏強",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-17",
-          "strength": "中立",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-18",
-          "strength": "偏弱",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-20",
-          "strength": "極弱",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-23",
-          "strength": "中立",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-24",
-          "strength": "中立",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-25",
-          "strength": "中立",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-26",
-          "strength": "中立",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-27",
-          "strength": "中立",
-          "source": "super"
-        },
-        {
-          "date": "2026-11-30",
-          "strength": "極強",
-          "source": "super"
-        },
-        {
-          "date": "2026-12-01",
-          "strength": "極強",
-          "source": "super"
-        },
-        {
-          "date": "2026-12-02",
-          "strength": "極強",
-          "source": "super"
-        },
-        {
-          "date": "2026-12-03",
-          "strength": "極強",
-          "source": "super"
-        },
-        {
-          "date": "2026-12-04",
-          "strength": "極強",
-          "source": "super"
         }
       ],
       "pool": {
