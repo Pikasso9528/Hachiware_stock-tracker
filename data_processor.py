@@ -479,7 +479,13 @@ def scan_super_folder(date_str, valid_codes):
     return codes, detail
 
 
-def scan_update_folder(valid_codes=None):
+def _near_codes(code, candidates, max_diff=2):
+    """同長度、最多 max_diff 位數字不同的候選代號（OCR 常把 3/2、4/1 等數字讀錯）。"""
+    return sorted(c for c in candidates
+                  if len(c) == len(code) and sum(a != b for a, b in zip(c, code)) <= max_diff)
+
+
+def scan_update_folder(valid_codes=None, pool_codes=None):
     """補漏資料夾：內容比照 super 的個股詳細頁格式。檔名若已是股票代號開頭
     （例如 8358.png）就直接採信檔名，只取相對強度表；檔名不是代號格式時
     （例如手機截圖預設檔名 S__12345678_0.jpg），改用截圖內容 OCR 辨識代號
@@ -488,7 +494,12 @@ def scan_update_folder(valid_codes=None):
     相對強度表合併（同一天以較晚處理到的那張為準），而不是整份覆蓋，避免
     其中一張涵蓋的日期範圍被另一張蓋掉；並印出提醒，讓使用者知道有重複。
     回傳 (paths, detail)：paths 為 {code: Path}（多張時取最後處理到的那張），
-    detail 為 {code: {date: 強度標籤}}。"""
+    detail 為 {code: {date: 強度標籤}}。
+
+    pool_codes（目前監控股池的代號）有給時：OCR 讀出的代號若不在監控股池，一律視為
+    疑似誤判、印出 [WARN] 並略過，不寫入強度。OCR 常把某檔監控股讀成另一個「真實存在」
+    的代號（例如 3105→2105、2308→2208），valid_codes 比對擋不住，強度會默默寫到錯的
+    股票上。檔名已是代號的截圖仍直接採信（使用者明確指定，可用來補非池內股票）。"""
     paths = {}
     detail = {}
     if not UPDATE_DIR.exists():
@@ -505,6 +516,13 @@ def scan_update_folder(valid_codes=None):
             if not code:
                 print(f"[WARN] update/ 補漏截圖 {img_path.name} 檔名非股票代號格式，"
                       f"且無法從截圖內容辨識出代號，已略過（也可手動將檔名改為代號.副檔名，例如 2308.jpg）",
+                      file=sys.stderr)
+                continue
+            if pool_codes is not None and code not in pool_codes:
+                near = _near_codes(code, pool_codes)
+                hint = f"，監控股池中相近代號：{'、'.join(near)}" if near else ""
+                print(f"[WARN] update/ 補漏截圖 {img_path.name} OCR 辨識為 {code}，但 {code} 不在監控股池，"
+                      f"疑似誤判，已略過{hint}（請確認截圖後將檔名改為正確代號.副檔名）",
                       file=sys.stderr)
                 continue
         if code in paths:
@@ -1361,11 +1379,12 @@ def update_pool(date_str):
     print(f"=== [pool] 處理日期: {date_str} ===")
     master = fetch_institutional_master(date_str)
     valid_codes = set(master.keys())
-    update_paths, update_detail = scan_update_folder(valid_codes)
+    db = load_tracker_db()
+    pool_codes = {c for c, e in db["stocks"].items() if e.get("pool", {}).get("active")}
+    update_paths, update_detail = scan_update_folder(valid_codes, pool_codes)
     if update_paths:
         print(f"  [update 補漏] {len(update_paths)} 檔: {sorted(update_paths.keys())}")
 
-    db = load_tracker_db()
     ensure_stock_entries(db, update_paths.keys(), master)  # 代號可能是新從截圖內容辨識出來的，補上名稱/市場
     apply_detail_updates(db, update_detail)
     recompute_pool_state(db, date_str, update_paths)
