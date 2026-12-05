@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "stocks": {
     "1203": {
       "name": "味王",
@@ -815,6 +815,11 @@
           "date": "2026-12-03",
           "strength": "未更新",
           "source": "missing"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "未更新",
+          "source": "missing"
         }
       ],
       "pool": {
@@ -1351,7 +1356,7 @@
         },
         {
           "date": "2026-11-30",
-          "strength": "極強",
+          "strength": "偏強",
           "source": "super"
         },
         {
@@ -1367,6 +1372,11 @@
         {
           "date": "2026-12-03",
           "strength": "偏弱",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "極弱",
           "source": "super"
         }
       ],
@@ -2078,6 +2088,11 @@
         {
           "date": "2026-12-03",
           "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ],
@@ -4108,7 +4123,7 @@
         },
         {
           "date": "2026-11-30",
-          "strength": "極強",
+          "strength": "偏強",
           "source": "super"
         },
         {
@@ -4124,6 +4139,11 @@
         {
           "date": "2026-12-03",
           "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ],
@@ -4692,6 +4712,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "未更新",
+          "source": "missing"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "未更新",
           "source": "missing"
         }
@@ -5458,7 +5483,7 @@
         },
         {
           "date": "2026-11-26",
-          "strength": "偏強",
+          "strength": "極強",
           "source": "super"
         },
         {
@@ -5483,7 +5508,12 @@
         },
         {
           "date": "2026-12-03",
-          "strength": "極強",
+          "strength": "偏強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ],
@@ -5825,7 +5855,7 @@
         },
         {
           "date": "2026-11-30",
-          "strength": "極強",
+          "strength": "偏強",
           "source": "super"
         },
         {
@@ -5841,6 +5871,11 @@
         {
           "date": "2026-12-03",
           "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ],
@@ -6234,6 +6269,11 @@
           "date": "2026-12-03",
           "strength": "中立",
           "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
+          "source": "super"
         }
       ],
       "pool": {
@@ -6554,6 +6594,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "未更新",
+          "source": "missing"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "未更新",
           "source": "missing"
         }
@@ -6896,7 +6941,7 @@
         },
         {
           "date": "2026-12-01",
-          "strength": "偏強",
+          "strength": "極強",
           "source": "super"
         },
         {
@@ -6907,6 +6952,11 @@
         {
           "date": "2026-12-03",
           "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "偏強",
           "source": "super"
         }
       ],
@@ -7213,6 +7263,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "未更新",
+          "source": "missing"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "未更新",
           "source": "missing"
         }
@@ -7571,6 +7626,11 @@
         {
           "date": "2026-12-03",
           "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ],
@@ -8099,7 +8159,7 @@
         },
         {
           "date": "2026-11-26",
-          "strength": "偏強",
+          "strength": "極強",
           "source": "super"
         },
         {
@@ -8109,12 +8169,12 @@
         },
         {
           "date": "2026-11-30",
-          "strength": "極強",
+          "strength": "偏強",
           "source": "super"
         },
         {
           "date": "2026-12-01",
-          "strength": "偏強",
+          "strength": "極強",
           "source": "super"
         },
         {
@@ -8124,6 +8184,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "中立",
           "source": "super"
         }
@@ -8463,6 +8528,11 @@
           "date": "2026-12-03",
           "strength": "偏強",
           "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
+          "source": "super"
         }
       ],
       "pool": {
@@ -8798,7 +8868,7 @@
         },
         {
           "date": "2026-11-30",
-          "strength": "極強",
+          "strength": "偏強",
           "source": "super"
         },
         {
@@ -8814,6 +8884,11 @@
         {
           "date": "2026-12-03",
           "strength": "偏強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ],
@@ -9145,7 +9220,7 @@
         },
         {
           "date": "2026-11-30",
-          "strength": "極強",
+          "strength": "偏強",
           "source": "super"
         },
         {
@@ -9161,6 +9236,11 @@
         {
           "date": "2026-12-03",
           "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ],
@@ -9512,7 +9592,12 @@
         },
         {
           "date": "2026-12-03",
-          "strength": "極強",
+          "strength": "偏強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ],
@@ -10078,6 +10163,11 @@
           "date": "2026-12-03",
           "strength": "中立",
           "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
+          "source": "super"
         }
       ],
       "pool": {
@@ -10383,6 +10473,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "未更新",
+          "source": "missing"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "未更新",
           "source": "missing"
         }
@@ -10712,6 +10807,11 @@
           "date": "2026-12-03",
           "strength": "極強",
           "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "未更新",
+          "source": "missing"
         }
       ],
       "pool": {
@@ -11243,7 +11343,7 @@
         },
         {
           "date": "2026-11-30",
-          "strength": "極強",
+          "strength": "偏強",
           "source": "super"
         },
         {
@@ -11258,6 +11358,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "中立",
           "source": "super"
         }
@@ -12323,7 +12428,7 @@
         },
         {
           "date": "2026-11-26",
-          "strength": "偏強",
+          "strength": "極強",
           "source": "super"
         },
         {
@@ -12333,7 +12438,7 @@
         },
         {
           "date": "2026-11-30",
-          "strength": "極強",
+          "strength": "偏強",
           "source": "super"
         },
         {
@@ -12348,6 +12453,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "極強",
           "source": "super"
         }
@@ -12704,6 +12814,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "未更新",
+          "source": "missing"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "未更新",
           "source": "missing"
         }
@@ -15421,7 +15536,7 @@
         },
         {
           "date": "2026-11-26",
-          "strength": "偏強",
+          "strength": "極強",
           "source": "super"
         },
         {
@@ -15447,6 +15562,11 @@
         {
           "date": "2026-12-03",
           "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ]
@@ -17282,7 +17402,7 @@
         },
         {
           "date": "2026-12-01",
-          "strength": "偏強",
+          "strength": "極強",
           "source": "super"
         },
         {
@@ -17293,6 +17413,11 @@
         {
           "date": "2026-12-03",
           "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
           "source": "super"
         }
       ]
@@ -17493,7 +17618,7 @@
         },
         {
           "date": "2026-11-26",
-          "strength": "偏強",
+          "strength": "極強",
           "source": "super"
         },
         {
@@ -17518,6 +17643,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "中立",
           "source": "super"
         }
@@ -17846,6 +17976,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "極強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "極強",
           "source": "super"
         }
@@ -18642,6 +18777,11 @@
           "date": "2026-12-03",
           "strength": "極強",
           "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
+          "source": "super"
         }
       ]
     },
@@ -18716,7 +18856,7 @@
         },
         {
           "date": "2026-11-25",
-          "strength": "極強",
+          "strength": "偏強",
           "source": "super"
         },
         {
@@ -18746,6 +18886,11 @@
         },
         {
           "date": "2026-12-03",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
           "strength": "中立",
           "source": "super"
         }
@@ -18804,6 +18949,46 @@
           "date": "2026-11-18",
           "strength": "偏弱",
           "source": "super"
+        },
+        {
+          "date": "2026-11-25",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-26",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-27",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-11-30",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-01",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-02",
+          "strength": "中立",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-03",
+          "strength": "偏強",
+          "source": "super"
+        },
+        {
+          "date": "2026-12-04",
+          "strength": "中立",
+          "source": "super"
         }
       ]
     },
@@ -18830,6 +19015,16 @@
     "2485": {
       "name": "兆赫",
       "market": "TW",
+      "history": []
+    },
+    "5274": {
+      "name": "信驊",
+      "market": "TWO",
+      "history": []
+    },
+    "6231": {
+      "name": "系微",
+      "market": "TWO",
       "history": []
     }
   }
