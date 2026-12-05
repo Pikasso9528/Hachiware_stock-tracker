@@ -24,7 +24,7 @@ description: Run a full 台股強勢股分析儀表板 refresh — updates all s
    （不加 `--category` 時預設為 `all`，即依序更新全部七個分頁。程式雖然支援省略 `--date`（會 fallback 到系統當下日期），但 Claude 執行時一律要明確帶入 `--date <日期>`，不要依賴這個 fallback——尤其午夜前後系統日期可能已經跳到隔天，但使用者説不定還在補前一天的截圖。日期不明確時先問清楚，不要自己假設今天／明天，詳見 README_SKILLS.txt 第7節。）
 3. 這一步在底層依序執行的其實就是 `update-focus` → `update-alpha` → `update-pullback` → `update-super` → `update_stock_future` → `update-group` → `update-pool` 各自的處理邏輯，最後統一寫出 `docs/history/<日期>.json` 與 `docs/today_summary.json`。
 4. 若有 `update/` 補漏截圖：依 `update-pool` 技能「`update/` 截圖一律全部視覺核對」一節，把**所有**非代號檔名的截圖（不只 OCR 失敗的）交給同一個視覺判讀 subagent 核對代號。發現 OCR 誤判就改檔名，重跑 `--category pool`，確認後才 commit。
-5. 執行完畢後，彙整回報七個分頁各自的檔數（焦點監控／α動能／回檔型／當日Super／股期／族群／監控股池），以及過程中出現的 `[WARN]` 警告（OCR 失敗、代號無法辨識、補漏代號不在監控股池、族群名稱辨識失敗等），以及視覺核對更正了哪些補漏截圖。
+5. 執行完畢後，彙整回報七個分頁各自的檔數（焦點監控／α動能／回檔型／當日Super／股期／族群／監控股池），以及過程中出現的 `[WARN]` 警告（OCR 失敗、代號無法辨識、補漏代號不在監控股池、強度等級與數值推估不一致、族群名稱辨識失敗等），以及視覺核對更正了哪些補漏截圖。
 6. 若這次有用到 `update/` 補漏截圖：該日期資料 commit 並 push 到 GitHub 之後，清空 `update/` 裡的截圖檔（規則同 update-pool 技能第 5 步）。
 7. 回報最後一行固定附上：`可輸入 /compact 或 /clear 再跑下一個日期`（使用者為了遠端連線會沿用同一個 session，清掉前一天的 context 才不會每輪重送舊紀錄，見 CLAUDE.md 第 4 節）。
 

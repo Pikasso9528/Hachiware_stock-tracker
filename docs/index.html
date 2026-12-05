@@ -461,6 +461,9 @@
   }
   .stars { display: flex; align-items: center; gap: 3px; font-size: 1.1rem; line-height: 1; }
   .stars span.dim { opacity: 0.85; }
+  .star-cell { display: inline-flex; flex-direction: column; align-items: center; min-width: 2.1em; }
+  .star-val { font-size: 0.6rem; color: var(--text); opacity: 0.75; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .badge-val { margin-left: 4px; font-variant-numeric: tabular-nums; font-weight: 400; }
   .added-date { font-size: 0.8rem; color: var(--text); }
 
   .group-row-wrap { display: flex; flex-direction: column; }
@@ -633,15 +636,29 @@
 
   function renderStars(stars) {
     var row = el("div", { class: "stars", title: "近5日強度（左：今日 → 右：4日前）" });
+    var anyValue = stars.some(function (s) { return typeof s.value === "number"; });
     stars.forEach(function (s, i) {
       var span = el("span", {
         style: "color:" + (STAR_COLOR[s.color] || STAR_COLOR.unknown) + (i === 0 ? ";transform:scale(1.15);display:inline-block" : ""),
         class: i === 0 ? "" : "dim",
         text: s.symbol
       });
-      row.appendChild(span);
+      if (!anyValue) {
+        row.appendChild(span);
+        return;
+      }
+      // 有相對強度數值時，每顆星下方顯示當天數值（手機無 hover，直接顯示）
+      var hasVal = typeof s.value === "number";
+      row.appendChild(el("span", {
+        class: "star-cell",
+        title: (s.date || "") + " " + s.level + (hasVal ? " " + formatValue(s.value) : "")
+      }, [span, el("span", { class: "star-val", text: hasVal ? formatValue(s.value) : "—" })]));
     });
     return row;
+  }
+
+  function formatValue(v) {
+    return (Math.round(v * 100) / 100).toFixed(2);
   }
 
   // 監控股池標籤顯示順序；group（族群）檢查的是各族群的成分股
@@ -701,7 +718,12 @@
 
     var strengthBlock = el("div", { class: "row-field" }, [
       el("span", { class: "field-label", text: "當日強度" }),
-      el("span", { class: "badge", style: badgeStyle, text: stock.today_strength })
+      el("span", { class: "badge", style: badgeStyle }, [
+        document.createTextNode(stock.today_strength),
+        typeof stock.today_value === "number"
+          ? el("span", { class: "badge-val", text: formatValue(stock.today_value) })
+          : null
+      ])
     ]);
 
     var starsBlock = el("div", { class: "row-field" }, [

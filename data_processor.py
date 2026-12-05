@@ -396,9 +396,67 @@ def scan_category_folder(category, date_str, valid_codes):
 # ---------------------------------------------------------------------------
 # OCR：個股詳細頁截圖（super / update）－ 擷取股票代號 + 「相對強度」歷史表
 # ---------------------------------------------------------------------------
+_VALUE_RE = re.compile(r"^-?\d{1,3}(?:\.\d{1,2})?$")
+
+
+def level_from_value(v):
+    """依『相對強度』數值推估等級（由實測截圖推得的分界，非來源 App 官方定義；僅用於檢查
+    OCR 讀到的等級是否合理，不用來覆寫等級）。"""
+    if v >= 10:
+        return "極強"
+    if v >= 5:
+        return "偏強"
+    if v > -5:
+        return "中立"
+    if v > -10:
+        return "偏弱"
+    return "極弱"
+
+
+def ocr_strength_values(img):
+    """讀出個股詳細頁『相對強度』表每一列的數值欄，回傳 {"YYYY-MM-DD": float}。
+    表格欄位（依實測截圖）：日期 x 0–27%｜相對強度指標 27–50%｜相對強度 50–67%｜收盤價｜大盤指數。
+    先用 image_to_data 找出日期欄每一列的垂直位置，再逐列裁切數值格、以數字白名單單行辨識，
+    避免整欄一次 OCR 時列數對不齊。讀不到或格式不合理的列直接略過（不猜）。"""
+    w, h = img.size
+    top = int(h * 0.52)
+    scale = 2
+    date_band = ImageOps.invert(img.crop((0, top, int(w * 0.27), h)).convert("L"))
+    date_band = date_band.point(lambda p: 255 if p > 90 else 0)
+    date_band = date_band.resize((date_band.width * scale, date_band.height * scale), Image.LANCZOS)
+    data = pytesseract.image_to_data(
+        date_band, lang="eng", config="--psm 6 -c tessedit_char_whitelist=0123456789",
+        output_type=pytesseract.Output.DICT,
+    )
+    values = {}
+    for i, txt in enumerate(data["text"]):
+        m = re.search(r"(20\d{6})", txt or "")
+        if not m:
+            continue
+        raw = m.group(1)
+        date_str = f"{raw[0:4]}-{raw[4:6]}-{raw[6:8]}"
+        y0 = top + data["top"][i] // scale
+        y1 = top + (data["top"][i] + data["height"][i]) // scale
+        pad = max(4, (y1 - y0) // 2)
+        cell = img.crop((int(w * 0.50), max(top, y0 - pad), int(w * 0.67), min(h, y1 + pad))).convert("L")
+        cell = ImageOps.invert(cell)
+        val = None
+        for thresh, sc in ((110, 4), (90, 4), (130, 3)):
+            b = cell.point(lambda p, t=thresh: 255 if p > t else 0)
+            b = b.resize((b.width * sc, b.height * sc), Image.LANCZOS)
+            txt2 = _ocr_single_line(b, "0123456789.-").replace(" ", "")
+            if _VALUE_RE.match(txt2):
+                val = float(txt2)
+                break
+        if val is not None:
+            values[date_str] = val
+    return values
+
+
 def ocr_super_detail(image_path, valid_codes=None):
     """解析單檔股票的『相對強度』詳細頁截圖。
-    回傳 (code, {"YYYY-MM-DD": 強度標籤, ...})，失敗則回傳 (None, {})。
+    回傳 (code, {"YYYY-MM-DD": {"strength": 強度標籤, "value": 相對強度數值或 None}, ...})，
+    失敗則回傳 (None, {})。
 
     數字 OCR 對某些字型的「3」「2」等偶爾會誤判，因此擷取到的代號候選一律需與
     valid_codes（當日三大法人資料的真實代號主檔）比對，非有效代號則視為辨識失敗，
@@ -450,10 +508,19 @@ def ocr_super_detail(image_path, valid_codes=None):
             if label:
                 labels[date_str] = label
 
+        values = ocr_strength_values(img)
+        rows = {d: {"strength": lbl, "value": values.get(d)} for d, lbl in labels.items()}
+
+        conflicts = [f"{d[5:]} {r['strength']}/{r['value']}" for d, r in sorted(rows.items())
+                     if r["value"] is not None and level_from_value(r["value"]) != r["strength"]]
+        if conflicts:
+            print(f"[WARN] {image_path.name}（{code or '代號未辨識'}）強度等級與數值推估不一致："
+                  f"{'、'.join(conflicts)}（推估：≥10 極強、5～10 偏強、-5～5 中立、-10～-5 偏弱、≤-10 極弱）",
+                  file=sys.stderr)
         if code is None:
             print(f"[WARN] 無法辨識股票代號 ({image_path.name})，請確認截圖或改放到 update/代號.png",
                   file=sys.stderr)
-        return code, labels
+        return code, rows
     except Exception as e:
         print(f"[WARN] 個股詳細頁 OCR 失敗 ({image_path.name}): {e}", file=sys.stderr)
         return None, {}
@@ -1007,17 +1074,26 @@ def ensure_stock_entries(db, codes, master):
 
 
 def apply_detail_updates(db, detail_updates):
-    """將截圖 OCR 出的『相對強度』表，逐日 upsert 進各股歷史（可一次回補多天）。"""
-    for code, day_labels in detail_updates.items():
+    """將截圖 OCR 出的『相對強度』表，逐日 upsert 進各股歷史（可一次回補多天）。
+    每日資料為 {"strength": 等級, "value": 數值或 None}（舊格式純字串等級亦可）。
+    這次沒讀到數值時：等級不變就保留舊數值，等級變了就移除舊數值（避免數值與等級對不上）。"""
+    for code, day_rows in detail_updates.items():
         entry = db["stocks"].setdefault(code, {"name": "—", "market": "TW", "history": []})
         hist = entry["history"]
         by_date = {h["date"]: h for h in hist}
-        for d, label in day_labels.items():
-            if d in by_date:
-                by_date[d]["strength"] = label
-                by_date[d]["source"] = "super"
-            else:
-                hist.append({"date": d, "strength": label, "source": "super"})
+        for d, row in day_rows.items():
+            if isinstance(row, str):
+                row = {"strength": row, "value": None}
+            h = by_date.get(d)
+            if h is None:
+                h = {"date": d}
+                hist.append(h)
+            elif row["value"] is None and h.get("strength") != row["strength"]:
+                h.pop("value", None)
+            h["strength"] = row["strength"]
+            h["source"] = "super"
+            if row["value"] is not None:
+                h["value"] = row["value"]
         hist.sort(key=lambda h: h["date"])
 
 
@@ -1105,11 +1181,27 @@ def strength_as_of(history, date_str):
     return UNKNOWN_LEVEL
 
 
+def value_as_of(history, date_str):
+    """「當日相對強度數值」：只認 date_str 當天的紀錄，沒有就回傳 None。"""
+    for h in reversed(history):
+        if h["date"] == date_str:
+            return h.get("value")
+    return None
+
+
 def stars_as_of(history, window):
     """五日強度星星：window 為最近 5 個交易日（新→舊，最左為當日 T0），
-    該日沒有強度紀錄就顯示 ❓，不往前遞補。"""
-    by_date = {h["date"]: h["strength"] for h in history}
-    return [star_info(by_date.get(d, UNKNOWN_LEVEL)) for d in window]
+    該日沒有強度紀錄就顯示 ❓，不往前遞補。每顆星附上日期與相對強度數值（有的話）。"""
+    by_date = {h["date"]: h for h in history}
+    stars = []
+    for d in window:
+        h = by_date.get(d, {})
+        s = star_info(h.get("strength", UNKNOWN_LEVEL))
+        s["date"] = d
+        if h.get("value") is not None:
+            s["value"] = h["value"]
+        stars.append(s)
+    return stars
 
 
 def five_day_window(db, date_str):
@@ -1132,6 +1224,7 @@ def build_tab_list(codes, db, date_str):
             "name": entry.get("name", "—"),
             "market": entry.get("market", "TW"),
             "today_strength": strength_as_of(history, date_str),
+            "today_value": value_as_of(history, date_str),
             "stars": stars_as_of(history, window),
         })
     items.sort(key=lambda x: (_STRENGTH_RANK.get(x["today_strength"], 5), x["code"]))
@@ -1150,6 +1243,7 @@ def build_pool_list(db, date_str):
             "name": entry.get("name", "—"),
             "market": entry.get("market", "TW"),
             "today_strength": strength_as_of(entry["history"], date_str),
+            "today_value": value_as_of(entry["history"], date_str),
             "stars": stars_as_of(entry["history"], window),
             "warned": pool.get("warned", False),
             "pinned": pool.get("pinned", False),
@@ -1177,6 +1271,7 @@ def refresh_tab_strengths(db, tabs, date_str):
         for item in items:
             history = db["stocks"].get(item["code"], {}).get("history", [])
             item["today_strength"] = strength_as_of(history, date_str)
+            item["today_value"] = value_as_of(history, date_str)
             item["stars"] = stars_as_of(history, window)
             item.pop("strength_date", None)
         items.sort(key=lambda x: (_STRENGTH_RANK.get(x["today_strength"], 5), x["code"]))
