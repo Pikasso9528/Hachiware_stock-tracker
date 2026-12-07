@@ -400,8 +400,8 @@ _VALUE_RE = re.compile(r"^-?\d{1,3}(?:\.\d{1,2})?$")
 
 
 def level_from_value(v):
-    """依『相對強度』數值推估等級（由實測截圖推得的分界，非來源 App 官方定義；僅用於檢查
-    OCR 讀到的等級是否合理，不用來覆寫等級）。"""
+    """依『相對強度』數值推估等級（由實測截圖推得的分界，非來源 App 官方定義）。
+    有數值時以此為準覆寫 OCR 讀到的等級文字（使用者 2026-12 決定）。"""
     if v >= 10:
         return "極強"
     if v >= 5:
@@ -508,15 +508,24 @@ def ocr_super_detail(image_path, valid_codes=None):
             if label:
                 labels[date_str] = label
 
+        # 有讀到數值的日子，等級一律以數值推估為準（等級文字 OCR 常把偏強讀成極強等），
+        # 只有讀不到數值時才沿用 OCR 讀到的等級文字。
         values = ocr_strength_values(img)
-        rows = {d: {"strength": lbl, "value": values.get(d)} for d, lbl in labels.items()}
-
-        conflicts = [f"{d[5:]} {r['strength']}/{r['value']}" for d, r in sorted(rows.items())
-                     if r["value"] is not None and level_from_value(r["value"]) != r["strength"]]
-        if conflicts:
-            print(f"[WARN] {image_path.name}（{code or '代號未辨識'}）強度等級與數值推估不一致："
-                  f"{'、'.join(conflicts)}（推估：≥10 極強、5～10 偏強、-5～5 中立、-10～-5 偏弱、≤-10 極弱）",
-                  file=sys.stderr)
+        rows = {}
+        fixed = []
+        for d in sorted(set(labels) | set(values)):
+            v = values.get(d)
+            lbl = labels.get(d)
+            if v is not None:
+                by_value = level_from_value(v)
+                if lbl and lbl != by_value:
+                    fixed.append(f"{d[5:]} {lbl}→{by_value}({v})")
+                lbl = by_value
+            if lbl:
+                rows[d] = {"strength": lbl, "value": v}
+        if fixed:
+            print(f"  [等級校正] {image_path.name}（{code or '代號未辨識'}）OCR 等級與數值不符，依數值改為："
+                  f"{'、'.join(fixed)}")
         if code is None:
             print(f"[WARN] 無法辨識股票代號 ({image_path.name})，請確認截圖或改放到 update/代號.png",
                   file=sys.stderr)

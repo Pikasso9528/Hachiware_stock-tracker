@@ -12,29 +12,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.03
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.79
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -3.11
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -1.59
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.3
           }
-        ]
+        ],
+        "today_value": 12.03
       },
       {
         "code": "2383",
@@ -45,29 +56,84 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 17.46
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 11.81
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 3.61
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -2.17
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.24
           }
-        ]
+        ],
+        "today_value": 17.46
+      },
+      {
+        "code": "2466",
+        "name": "冠西電",
+        "market": "TW",
+        "today_strength": "極強",
+        "stars": [
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 29.65
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 20.8
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 22.46
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.85
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 10.14
+          }
+        ],
+        "today_value": 29.65
       },
       {
         "code": "2492",
@@ -78,29 +144,84 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 15.35
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 19.34
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 17.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.67
           }
-        ]
+        ],
+        "today_value": 15.35
+      },
+      {
+        "code": "3441",
+        "name": "聯一光",
+        "market": "TWO",
+        "today_strength": "極強",
+        "stars": [
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 22.89
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 22.05
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 12.28
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 11.19
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 4.39
+          }
+        ],
+        "today_value": 22.89
       },
       {
         "code": "3491",
@@ -111,29 +232,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.06
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.97
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -3.43
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -4.86
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -3.7
           }
-        ]
+        ],
+        "today_value": 12.06
       },
       {
         "code": "6187",
@@ -144,29 +276,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 17.35
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 10.04
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 1.66
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.01
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 9.16
           }
-        ]
+        ],
+        "today_value": 17.35
       },
       {
         "code": "6213",
@@ -177,29 +320,84 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 19.55
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 16.85
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 8.39
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 7.22
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 15.61
           }
-        ]
+        ],
+        "today_value": 19.55
+      },
+      {
+        "code": "3016",
+        "name": "嘉晶",
+        "market": "TW",
+        "today_strength": "偏強",
+        "stars": [
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.87
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 3.7
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 2.87
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.32
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 16.6
+          }
+        ],
+        "today_value": 8.87
       },
       {
         "code": "3044",
@@ -210,29 +408,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 6.41
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 2.4
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 2.26
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -2.36
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -2.86
           }
-        ]
+        ],
+        "today_value": 6.41
       },
       {
         "code": "3661",
@@ -243,29 +452,172 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 7.98
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 1.92
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 1.62
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -0.82
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.08
           }
-        ]
+        ],
+        "today_value": 7.98
+      },
+      {
+        "code": "6278",
+        "name": "台表科",
+        "market": "TW",
+        "today_strength": "偏強",
+        "stars": [
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 5.04
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": -2.78
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -1.31
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 1.44
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 4.76
+          }
+        ],
+        "today_value": 5.04
+      },
+      {
+        "code": "5536",
+        "name": "聖暉*",
+        "market": "TWO",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06",
+            "value": 0.61
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 0.11
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 4.21
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 5.64
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 3.36
+          }
+        ],
+        "today_value": 0.61
+      },
+      {
+        "code": "6449",
+        "name": "鈺邦",
+        "market": "TW",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06",
+            "value": 0.44
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.66
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 7.47
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 9.1
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.02
+          }
+        ],
+        "today_value": 0.44
       },
       {
         "code": "1476",
@@ -276,29 +628,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "1477",
@@ -309,29 +667,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "1785",
@@ -342,95 +706,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "2466",
-        "name": "冠西電",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
-      },
-      {
-        "code": "3016",
-        "name": "嘉晶",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3147",
@@ -441,29 +745,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3219",
@@ -474,29 +784,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3265",
@@ -507,62 +823,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "3441",
-        "name": "聯一光",
-        "market": "TWO",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3689",
@@ -573,29 +862,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3693",
@@ -606,29 +901,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4116",
@@ -639,29 +940,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4556",
@@ -672,29 +979,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4755",
@@ -705,29 +1018,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4931",
@@ -738,29 +1057,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "5347",
@@ -771,29 +1096,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "5432",
@@ -804,62 +1135,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "5536",
-        "name": "聖暉*",
-        "market": "TWO",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6197",
@@ -870,29 +1174,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6239",
@@ -903,29 +1213,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6257",
@@ -936,62 +1252,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "6278",
-        "name": "台表科",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6290",
@@ -1002,62 +1291,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "6449",
-        "name": "鈺邦",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6669",
@@ -1068,29 +1330,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6683",
@@ -1101,29 +1369,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6716",
@@ -1134,29 +1408,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "7788",
@@ -1167,29 +1447,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       }
     ],
     "alpha": [
@@ -1202,29 +1488,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.32
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 8.24
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 3.49
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.04
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 12.76
           }
-        ]
+        ],
+        "today_value": 12.32
       },
       {
         "code": "2368",
@@ -1235,29 +1532,84 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.03
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.79
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -3.11
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -1.59
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.3
           }
-        ]
+        ],
+        "today_value": 12.03
+      },
+      {
+        "code": "2466",
+        "name": "冠西電",
+        "market": "TW",
+        "today_strength": "極強",
+        "stars": [
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 29.65
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 20.8
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 22.46
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.85
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 10.14
+          }
+        ],
+        "today_value": 29.65
       },
       {
         "code": "2492",
@@ -1268,29 +1620,84 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 15.35
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 19.34
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 17.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.67
           }
-        ]
+        ],
+        "today_value": 15.35
+      },
+      {
+        "code": "3441",
+        "name": "聯一光",
+        "market": "TWO",
+        "today_strength": "極強",
+        "stars": [
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 22.89
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 22.05
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 12.28
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 11.19
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 4.39
+          }
+        ],
+        "today_value": 22.89
       },
       {
         "code": "3491",
@@ -1301,29 +1708,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.06
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.97
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -3.43
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -4.86
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -3.7
           }
-        ]
+        ],
+        "today_value": 12.06
       },
       {
         "code": "6187",
@@ -1334,29 +1752,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 17.35
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 10.04
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 1.66
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.01
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 9.16
           }
-        ]
+        ],
+        "today_value": 17.35
       },
       {
         "code": "6213",
@@ -1367,29 +1796,128 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 19.55
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 16.85
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 8.39
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 7.22
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 15.61
           }
-        ]
+        ],
+        "today_value": 19.55
+      },
+      {
+        "code": "6672",
+        "name": "騰輝電子-KY",
+        "market": "TW",
+        "today_strength": "極強",
+        "stars": [
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 10.28
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 18.53
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 29.08
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 19.46
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 20.65
+          }
+        ],
+        "today_value": 10.28
+      },
+      {
+        "code": "3016",
+        "name": "嘉晶",
+        "market": "TW",
+        "today_strength": "偏強",
+        "stars": [
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.87
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 3.7
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 2.87
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.32
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 16.6
+          }
+        ],
+        "today_value": 8.87
       },
       {
         "code": "3044",
@@ -1400,29 +1928,84 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 6.41
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 2.4
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 2.26
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -2.36
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -2.86
           }
-        ]
+        ],
+        "today_value": 6.41
+      },
+      {
+        "code": "6278",
+        "name": "台表科",
+        "market": "TW",
+        "today_strength": "偏強",
+        "stars": [
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 5.04
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": -2.78
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -1.31
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 1.44
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 4.76
+          }
+        ],
+        "today_value": 5.04
       },
       {
         "code": "6488",
@@ -1433,29 +2016,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.02
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 10.31
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 24.15
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 13.77
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 9.4
           }
-        ]
+        ],
+        "today_value": 8.02
       },
       {
         "code": "8021",
@@ -1466,29 +2060,343 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.49
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 11.53
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 13.44
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.11
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 2.12
           }
-        ]
+        ],
+        "today_value": 8.49
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "market": "TW",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 2.39
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 0.95
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -0.95
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.08
+          }
+        ],
+        "today_value": null
+      },
+      {
+        "code": "2330",
+        "name": "台積電",
+        "market": "TW",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 0.13
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -0.76
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 0.73
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.35
+          }
+        ],
+        "today_value": null
+      },
+      {
+        "code": "3017",
+        "name": "奇鋐",
+        "market": "TW",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 0.67
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -0.6
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -1.95
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.56
+          }
+        ],
+        "today_value": null
+      },
+      {
+        "code": "3167",
+        "name": "大量",
+        "market": "TW",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06",
+            "value": 1.58
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 8.59
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 6.87
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 2.06
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 0.11
+          }
+        ],
+        "today_value": 1.58
+      },
+      {
+        "code": "3711",
+        "name": "日月光投控",
+        "market": "TW",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 1.85
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 2.01
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 0.89
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 1.89
+          }
+        ],
+        "today_value": null
+      },
+      {
+        "code": "6505",
+        "name": "台塑化",
+        "market": "TW",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06",
+            "value": 4.71
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": -2.36
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 4.27
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 7.34
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 11.91
+          }
+        ],
+        "today_value": 4.71
+      },
+      {
+        "code": "8046",
+        "name": "南電",
+        "market": "TW",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 7.87
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 13.19
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 13.83
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 11.2
+          }
+        ],
+        "today_value": null
       },
       {
         "code": "1773",
@@ -1499,29 +2407,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2254",
@@ -1532,62 +2446,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2316",
@@ -1598,62 +2485,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "2330",
-        "name": "台積電",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2404",
@@ -1664,62 +2524,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "2466",
-        "name": "冠西電",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2476",
@@ -1730,95 +2563,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "3016",
-        "name": "嘉晶",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
-      },
-      {
-        "code": "3017",
-        "name": "奇鋐",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3030",
@@ -1829,29 +2602,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3147",
@@ -1862,62 +2641,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "3167",
-        "name": "大量",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3219",
@@ -1928,29 +2680,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3265",
@@ -1961,95 +2719,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "3441",
-        "name": "聯一光",
-        "market": "TWO",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
-      },
-      {
-        "code": "3711",
-        "name": "日月光投控",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4556",
@@ -2060,29 +2758,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4755",
@@ -2093,29 +2797,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "5347",
@@ -2126,29 +2836,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "5432",
@@ -2159,29 +2875,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6197",
@@ -2192,29 +2914,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6199",
@@ -2225,29 +2953,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6239",
@@ -2258,29 +2992,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6257",
@@ -2291,62 +3031,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "6278",
-        "name": "台表科",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6290",
@@ -2357,62 +3070,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "6505",
-        "name": "台塑化",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6658",
@@ -2423,62 +3109,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "6672",
-        "name": "騰輝電子-KY",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6716",
@@ -2489,29 +3148,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "7788",
@@ -2522,62 +3187,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
-        ]
-      },
-      {
-        "code": "8046",
-        "name": "南電",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "偏強",
-            "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "極強",
-            "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "極強",
-            "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "極強",
-            "symbol": "★",
-            "color": "gold"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8150",
@@ -2588,29 +3226,39 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.6
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 19.76
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 2.44
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 7.46
           }
-        ]
+        ],
+        "today_value": null
       }
     ],
     "pullback": [
@@ -2623,29 +3271,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.32
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 8.24
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 3.49
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.04
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 12.76
           }
-        ]
+        ],
+        "today_value": 12.32
       },
       {
         "code": "2492",
@@ -2656,29 +3315,84 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 15.35
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 19.34
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 17.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.67
           }
-        ]
+        ],
+        "today_value": 15.35
+      },
+      {
+        "code": "6672",
+        "name": "騰輝電子-KY",
+        "market": "TW",
+        "today_strength": "極強",
+        "stars": [
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 10.28
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 18.53
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 29.08
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 19.46
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 20.65
+          }
+        ],
+        "today_value": 10.28
       },
       {
         "code": "2313",
@@ -2689,29 +3403,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 9.21
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 6.02
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -1.77
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 0.22
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 1.57
           }
-        ]
+        ],
+        "today_value": 9.21
       },
       {
         "code": "6488",
@@ -2722,29 +3447,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.02
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 10.31
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 24.15
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 13.77
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 9.4
           }
-        ]
+        ],
+        "today_value": 8.02
       },
       {
         "code": "8021",
@@ -2755,29 +3491,84 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.49
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 11.53
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 13.44
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.11
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 2.12
           }
-        ]
+        ],
+        "today_value": 8.49
+      },
+      {
+        "code": "6505",
+        "name": "台塑化",
+        "market": "TW",
+        "today_strength": "中立",
+        "stars": [
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06",
+            "value": 4.71
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": -2.36
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 4.27
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 7.34
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 11.91
+          }
+        ],
+        "today_value": 4.71
       },
       {
         "code": "5483",
@@ -2788,95 +3579,38 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 15.42
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 11.52
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 12.92
           }
-        ]
-      },
-      {
-        "code": "6505",
-        "name": "台塑化",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
-      },
-      {
-        "code": "6672",
-        "name": "騰輝電子-KY",
-        "market": "TW",
-        "today_strength": "未更新",
-        "stars": [
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8150",
@@ -2887,29 +3621,39 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.6
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 19.76
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 2.44
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 7.46
           }
-        ]
+        ],
+        "today_value": null
       }
     ],
     "super": [
@@ -2922,29 +3666,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.32
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 8.24
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 3.49
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.04
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 12.76
           }
-        ]
+        ],
+        "today_value": 12.32
       },
       {
         "code": "2368",
@@ -2955,29 +3710,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.03
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.79
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -3.11
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -1.59
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.3
           }
-        ]
+        ],
+        "today_value": 12.03
       },
       {
         "code": "2383",
@@ -2988,29 +3754,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 17.46
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 11.81
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 3.61
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -2.17
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.24
           }
-        ]
+        ],
+        "today_value": 17.46
       },
       {
         "code": "2492",
@@ -3021,29 +3798,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 15.35
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 19.34
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 17.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.67
           }
-        ]
+        ],
+        "today_value": 15.35
       },
       {
         "code": "3491",
@@ -3054,29 +3842,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.06
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.97
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -3.43
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -4.86
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -3.7
           }
-        ]
+        ],
+        "today_value": 12.06
       },
       {
         "code": "6187",
@@ -3087,29 +3886,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 17.35
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 10.04
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 1.66
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.01
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 9.16
           }
-        ]
+        ],
+        "today_value": 17.35
       },
       {
         "code": "6213",
@@ -3120,29 +3930,40 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 19.55
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 16.85
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 8.39
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 7.22
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 15.61
           }
-        ]
+        ],
+        "today_value": 19.55
       },
       {
         "code": "2313",
@@ -3153,29 +3974,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 9.21
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 6.02
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -1.77
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 0.22
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 1.57
           }
-        ]
+        ],
+        "today_value": 9.21
       },
       {
         "code": "3044",
@@ -3186,29 +4018,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 6.41
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 2.4
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 2.26
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -2.36
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -2.86
           }
-        ]
+        ],
+        "today_value": 6.41
       },
       {
         "code": "3661",
@@ -3219,29 +4062,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 7.98
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 1.92
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 1.62
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -0.82
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.08
           }
-        ]
+        ],
+        "today_value": 7.98
       },
       {
         "code": "6285",
@@ -3252,29 +4106,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 5.67
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 2.02
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 0.59
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -1.73
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 3.06
           }
-        ]
+        ],
+        "today_value": 5.67
       },
       {
         "code": "6488",
@@ -3285,29 +4150,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.02
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 10.31
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 24.15
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 13.77
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 9.4
           }
-        ]
+        ],
+        "today_value": 8.02
       },
       {
         "code": "8021",
@@ -3318,29 +4194,40 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.49
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 11.53
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 13.44
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.11
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 2.12
           }
-        ]
+        ],
+        "today_value": 8.49
       }
     ],
     "pool": [
@@ -3353,32 +4240,43 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.32
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 8.24
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 3.49
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.04
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 12.76
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-08-31"
+        "added_date": "2026-08-31",
+        "today_value": 12.32
       },
       {
         "code": "2368",
@@ -3389,32 +4287,43 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.03
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.79
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -3.11
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -1.59
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.3
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": 12.03
       },
       {
         "code": "2383",
@@ -3425,32 +4334,43 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 17.46
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 11.81
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 3.61
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -2.17
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.24
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": 17.46
       },
       {
         "code": "2492",
@@ -3461,32 +4381,43 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 15.35
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 19.34
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 17.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.93
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.67
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": 15.35
       },
       {
         "code": "3491",
@@ -3497,32 +4428,43 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 12.06
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.97
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -3.43
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -4.86
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -3.7
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": 12.06
       },
       {
         "code": "6187",
@@ -3533,32 +4475,43 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 17.35
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 10.04
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 1.66
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.01
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 9.16
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-09-29"
+        "added_date": "2026-09-29",
+        "today_value": 17.35
       },
       {
         "code": "6213",
@@ -3569,32 +4522,43 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 19.55
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 16.85
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 8.39
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 7.22
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 15.61
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-10-01"
+        "added_date": "2026-10-01",
+        "today_value": 19.55
       },
       {
         "code": "2313",
@@ -3605,32 +4569,43 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 9.21
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 6.02
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -1.77
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 0.22
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 1.57
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": 9.21
       },
       {
         "code": "3044",
@@ -3641,32 +4616,43 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 6.41
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 2.4
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 2.26
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -2.36
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -2.86
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-10-06"
+        "added_date": "2026-10-06",
+        "today_value": 6.41
       },
       {
         "code": "3661",
@@ -3677,32 +4663,43 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 7.98
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 1.92
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 1.62
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -0.82
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.08
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-09-01"
+        "added_date": "2026-09-01",
+        "today_value": 7.98
       },
       {
         "code": "6285",
@@ -3713,32 +4710,43 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 5.67
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 2.02
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 0.59
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -1.73
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 3.06
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-10-06"
+        "added_date": "2026-10-06",
+        "today_value": 5.67
       },
       {
         "code": "6488",
@@ -3749,32 +4757,43 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.02
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 10.31
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 24.15
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 13.77
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 9.4
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-09-30"
+        "added_date": "2026-09-30",
+        "today_value": 8.02
       },
       {
         "code": "8021",
@@ -3785,32 +4804,43 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.49
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 11.53
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 13.44
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.11
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 2.12
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": 8.49
       },
       {
         "code": "2006",
@@ -3821,32 +4851,38 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
         ],
         "warned": true,
         "pinned": false,
-        "added_date": "2026-08-31"
+        "added_date": "2026-08-31",
+        "today_value": null
       },
       {
         "code": "2105",
@@ -3857,32 +4893,38 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
-            "level": "極強",
-            "symbol": "★",
-            "color": "gold"
+            "level": "未更新",
+            "symbol": "❓",
+            "color": "unknown",
+            "date": "2026-09-30"
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-09-30"
+        "added_date": "2026-09-30",
+        "today_value": null
       },
       {
         "code": "2208",
@@ -3893,104 +4935,130 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
+            "level": "未更新",
+            "symbol": "❓",
+            "color": "unknown",
+            "date": "2026-09-30"
           }
         ],
         "warned": true,
         "pinned": false,
-        "added_date": "2026-09-30"
+        "added_date": "2026-09-30",
+        "today_value": null
       },
       {
         "code": "2308",
         "name": "台達電",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 2.39
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 0.95
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -0.95
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.08
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "2330",
         "name": "台積電",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 0.13
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -0.76
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 0.73
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.35
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "2745",
@@ -4001,32 +5069,38 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
+            "level": "未更新",
+            "symbol": "❓",
+            "color": "unknown",
+            "date": "2026-09-30"
           }
         ],
         "warned": true,
         "pinned": false,
-        "added_date": "2026-09-30"
+        "added_date": "2026-09-30",
+        "today_value": null
       },
       {
         "code": "2911",
@@ -4037,104 +5111,130 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
-            "level": "偏強",
-            "symbol": "★",
-            "color": "gold"
+            "level": "未更新",
+            "symbol": "❓",
+            "color": "unknown",
+            "date": "2026-09-30"
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-09-30"
+        "added_date": "2026-09-30",
+        "today_value": null
       },
       {
         "code": "3017",
         "name": "奇鋐",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 0.67
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": -0.6
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -1.95
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -0.56
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3037",
         "name": "欣興",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 9.07
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 10.25
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 1.85
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 1.74
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3042",
@@ -4145,140 +5245,176 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 8.78
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.95
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 6.51
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-10-01"
+        "added_date": "2026-10-01",
+        "today_value": null
       },
       {
         "code": "3055",
         "name": "蔚華科",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02"
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.84
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 3.4
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-09-02"
+        "added_date": "2026-09-02",
+        "today_value": null
       },
       {
         "code": "3081",
         "name": "聯亞",
         "market": "TWO",
-        "today_strength": "未更新",
+        "today_strength": "偏強",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
-          },
-          {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05"
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 5.61
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -2.17
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 1.01
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3105",
         "name": "穩懋",
         "market": "TWO",
-        "today_strength": "未更新",
+        "today_strength": "偏強",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 9.77
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 18.11
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.49
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 9.51
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-09-01"
+        "added_date": "2026-09-01",
+        "today_value": null
       },
       {
         "code": "3108",
@@ -4289,32 +5425,38 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3189",
@@ -4325,68 +5467,84 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 9.19
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 8.18
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 4.31
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 7.52
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3324",
         "name": "雙鴻",
         "market": "TWO",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏弱",
+            "symbol": "★",
+            "color": "dark",
+            "date": "2026-10-02"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "極弱",
+            "symbol": "★",
+            "color": "dark",
+            "date": "2026-10-01"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-09-30"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3665",
@@ -4397,68 +5555,85 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 11.35
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3711",
         "name": "日月光投控",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 1.85
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 2.01
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 0.89
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 1.89
           }
         ],
         "warned": true,
         "pinned": false,
-        "added_date": "2026-09-09"
+        "added_date": "2026-09-09",
+        "today_value": null
       },
       {
         "code": "4749",
@@ -4469,32 +5644,38 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "4919",
@@ -4505,32 +5686,41 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 18.52
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 11.08
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 3.81
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-10-01"
+        "added_date": "2026-10-01",
+        "today_value": null
       },
       {
         "code": "4958",
@@ -4541,68 +5731,88 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 9.91
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 10.77
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 6.57
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 7.64
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-08-31"
+        "added_date": "2026-08-31",
+        "today_value": null
       },
       {
         "code": "4989",
         "name": "榮科",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "偏強",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 11.39
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 5.62
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 2.18
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 2.29
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "5483",
@@ -4613,32 +5823,41 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 15.42
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 11.52
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 12.92
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-10-02"
+        "added_date": "2026-10-02",
+        "today_value": null
       },
       {
         "code": "6182",
@@ -4649,32 +5868,41 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 9.8
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 7.2
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 15.6
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-10-02"
+        "added_date": "2026-10-02",
+        "today_value": null
       },
       {
         "code": "6196",
@@ -4685,32 +5913,42 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 12.37
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 11.83
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 5.86
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 7.01
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-09-30"
+        "added_date": "2026-09-30",
+        "today_value": null
       },
       {
         "code": "6207",
@@ -4721,32 +5959,42 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": -3.03
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 5.86
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 15.32
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 32.91
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-10-02"
+        "added_date": "2026-10-02",
+        "today_value": null
       },
       {
         "code": "6274",
@@ -4757,104 +6005,131 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 13.41
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 7.32
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 1.99
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 4.56
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "6442",
         "name": "光聖",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "偏強",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06",
+            "value": 8.45
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 10.73
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 6.56
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -3.95
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": -1.2
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": 8.45
       },
       {
         "code": "6789",
         "name": "采鈺",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "7928",
@@ -4865,104 +6140,126 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-05"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-09-30"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "8028",
         "name": "昇陽半導體",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-05"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-02"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30"
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-09-29"
+        "added_date": "2026-09-29",
+        "today_value": null
       },
       {
         "code": "8046",
         "name": "南電",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 7.87
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 13.19
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-01",
+            "value": 13.83
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 11.2
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "8150",
@@ -4973,140 +6270,177 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-10-06"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": 4.6
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-02",
+            "value": 19.76
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 2.44
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-09-30",
+            "value": 7.46
           }
         ],
         "warned": false,
         "pinned": false,
-        "added_date": "2026-10-02"
+        "added_date": "2026-10-02",
+        "today_value": null
       },
       {
         "code": "8358",
         "name": "金居",
         "market": "TWO",
-        "today_strength": "未更新",
+        "today_strength": "偏強",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-10-06"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-10-05",
+            "value": 11.46
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-02",
+            "value": 2.44
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": -1.86
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 0.05
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "8431",
         "name": "匯鑽科",
         "market": "TWO",
-        "today_strength": "未更新",
+        "today_strength": "偏弱",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏弱",
+            "symbol": "★",
+            "color": "dark",
+            "date": "2026-10-06"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏弱",
+            "symbol": "★",
+            "color": "dark",
+            "date": "2026-10-05"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏弱",
+            "symbol": "★",
+            "color": "dark",
+            "date": "2026-10-02"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-01"
           },
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-09-30"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "8996",
         "name": "高力",
         "market": "TW",
-        "today_strength": "未更新",
+        "today_strength": "中立",
         "stars": [
           {
-            "level": "未更新",
-            "symbol": "❓",
-            "color": "unknown"
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-10-06",
+            "value": -0.8
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-05",
+            "value": -4.32
           },
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-10-02",
+            "value": -6.5
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-10-01",
+            "value": 1.6
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-09-30",
+            "value": 4.67
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": -0.8
       }
     ],
     "stock_future": [

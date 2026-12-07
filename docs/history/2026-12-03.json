@@ -12,29 +12,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2383",
@@ -45,29 +51,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "偏強",
-            "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3037",
@@ -78,29 +90,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3081",
@@ -111,29 +129,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3105",
@@ -144,29 +168,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3324",
@@ -177,62 +207,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
-      },
-      {
-        "code": "6274",
-        "name": "台燿",
-        "market": "TWO",
-        "today_strength": "極強",
-        "stars": [
-          {
-            "level": "極強",
-            "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "中立",
-            "symbol": "☆",
-            "color": "neutral"
-          }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6442",
@@ -243,29 +246,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8021",
@@ -276,29 +285,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8358",
@@ -309,29 +324,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8996",
@@ -342,29 +363,74 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
+      },
+      {
+        "code": "6274",
+        "name": "台燿",
+        "market": "TWO",
+        "today_strength": "偏強",
+        "stars": [
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-12-03"
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-12-02"
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-12-01"
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-11-30"
+          },
+          {
+            "level": "中立",
+            "symbol": "☆",
+            "color": "neutral",
+            "date": "2026-11-27"
+          }
+        ],
+        "today_value": null
       },
       {
         "code": "1303",
@@ -375,29 +441,35 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2308",
@@ -408,29 +480,35 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3017",
@@ -441,29 +519,35 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3189",
@@ -474,29 +558,35 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "偏強",
-            "symbol": "★",
-            "color": "gold"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2368",
@@ -507,29 +597,35 @@
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-12-03"
           },
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-12-02"
           },
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-12-01"
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "極強",
-            "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "1477",
@@ -540,29 +636,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "1519",
@@ -573,29 +675,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "1560",
@@ -606,29 +714,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "1597",
@@ -639,29 +753,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "1815",
@@ -672,29 +792,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2301",
@@ -705,29 +831,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2316",
@@ -738,29 +870,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2327",
@@ -771,29 +909,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2344",
@@ -804,29 +948,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2345",
@@ -837,29 +987,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2351",
@@ -870,29 +1026,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2360",
@@ -903,29 +1065,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2377",
@@ -936,29 +1104,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2395",
@@ -969,29 +1143,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2408",
@@ -1002,29 +1182,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2449",
@@ -1035,29 +1221,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2455",
@@ -1068,29 +1260,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2464",
@@ -1101,29 +1299,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2465",
@@ -1134,29 +1338,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2472",
@@ -1167,29 +1377,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2481",
@@ -1200,29 +1416,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2486",
@@ -1233,29 +1455,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2492",
@@ -1266,29 +1494,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2603",
@@ -1299,29 +1533,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3006",
@@ -1332,29 +1572,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3008",
@@ -1365,29 +1611,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3016",
@@ -1398,29 +1650,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3026",
@@ -1431,29 +1689,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3029",
@@ -1464,29 +1728,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3035",
@@ -1497,29 +1767,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3042",
@@ -1530,29 +1806,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3046",
@@ -1563,29 +1845,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3090",
@@ -1596,29 +1884,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3163",
@@ -1629,29 +1923,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3167",
@@ -1662,29 +1962,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3211",
@@ -1695,29 +2001,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3234",
@@ -1728,29 +2040,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3260",
@@ -1761,29 +2079,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3264",
@@ -1794,29 +2118,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3265",
@@ -1827,29 +2157,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3305",
@@ -1860,29 +2196,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3363",
@@ -1893,29 +2235,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3374",
@@ -1926,29 +2274,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3406",
@@ -1959,29 +2313,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3443",
@@ -1992,29 +2352,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3450",
@@ -2025,29 +2391,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3455",
@@ -2058,29 +2430,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3491",
@@ -2091,29 +2469,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3498",
@@ -2124,29 +2508,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3529",
@@ -2157,29 +2547,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3583",
@@ -2190,29 +2586,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3605",
@@ -2223,29 +2625,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3624",
@@ -2256,29 +2664,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3661",
@@ -2289,29 +2703,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3665",
@@ -2322,29 +2742,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3693",
@@ -2355,29 +2781,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3711",
@@ -2388,29 +2820,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3715",
@@ -2421,29 +2859,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4722",
@@ -2454,29 +2898,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4908",
@@ -2487,29 +2937,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4916",
@@ -2520,29 +2976,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4919",
@@ -2553,29 +3015,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4931",
@@ -2586,29 +3054,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4971",
@@ -2619,29 +3093,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4977",
@@ -2652,29 +3132,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4979",
@@ -2685,29 +3171,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4991",
@@ -2718,29 +3210,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "5439",
@@ -2751,29 +3249,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "5483",
@@ -2784,29 +3288,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6147",
@@ -2817,29 +3327,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6173",
@@ -2850,29 +3366,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6187",
@@ -2883,29 +3405,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6196",
@@ -2916,29 +3444,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6213",
@@ -2949,29 +3483,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6217",
@@ -2982,29 +3522,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6223",
@@ -3015,29 +3561,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6239",
@@ -3048,29 +3600,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6257",
@@ -3081,29 +3639,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6271",
@@ -3114,29 +3678,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6278",
@@ -3147,29 +3717,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6285",
@@ -3180,29 +3756,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6290",
@@ -3213,29 +3795,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6415",
@@ -3246,29 +3834,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6426",
@@ -3279,29 +3873,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6446",
@@ -3312,29 +3912,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6449",
@@ -3345,29 +3951,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6451",
@@ -3378,29 +3990,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6488",
@@ -3411,29 +4029,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6531",
@@ -3444,29 +4068,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6538",
@@ -3477,29 +4107,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6669",
@@ -3510,29 +4146,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6672",
@@ -3543,29 +4185,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6690",
@@ -3576,29 +4224,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6706",
@@ -3609,29 +4263,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6805",
@@ -3642,29 +4302,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6830",
@@ -3675,29 +4341,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6834",
@@ -3708,29 +4380,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6870",
@@ -3741,29 +4419,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "7765",
@@ -3774,29 +4458,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "7788",
@@ -3807,29 +4497,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "7795",
@@ -3840,29 +4536,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8028",
@@ -3873,29 +4575,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8033",
@@ -3906,29 +4614,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8069",
@@ -3939,29 +4653,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8099",
@@ -3972,29 +4692,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8227",
@@ -4005,29 +4731,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8299",
@@ -4038,29 +4770,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       }
     ],
     "alpha": [
@@ -4073,29 +4811,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2597",
@@ -4106,29 +4850,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3491",
@@ -4139,29 +4889,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3715",
@@ -4172,29 +4928,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6199",
@@ -4205,29 +4967,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6690",
@@ -4238,29 +5006,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6870",
@@ -4271,29 +5045,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6925",
@@ -4304,29 +5084,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "7717",
@@ -4337,29 +5123,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "7765",
@@ -4370,29 +5162,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       }
     ],
     "pullback": [
@@ -4405,29 +5203,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2383",
@@ -4438,29 +5242,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "偏強",
-            "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3037",
@@ -4471,29 +5281,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3105",
@@ -4504,29 +5320,35 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "1303",
@@ -4537,29 +5359,35 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2368",
@@ -4570,29 +5398,35 @@
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-12-03"
           },
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-12-02"
           },
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-12-01"
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "極強",
-            "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "1815",
@@ -4603,29 +5437,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2049",
@@ -4636,29 +5476,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2301",
@@ -4669,29 +5515,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2327",
@@ -4702,29 +5554,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2344",
@@ -4735,29 +5593,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2408",
@@ -4768,29 +5632,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2449",
@@ -4801,29 +5671,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2454",
@@ -4834,29 +5710,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2455",
@@ -4867,29 +5749,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "2465",
@@ -4900,29 +5788,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3016",
@@ -4933,29 +5827,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3163",
@@ -4966,29 +5866,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3231",
@@ -4999,29 +5905,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3264",
@@ -5032,29 +5944,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3374",
@@ -5065,29 +5983,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3711",
@@ -5098,29 +6022,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "3715",
@@ -5131,29 +6061,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "4916",
@@ -5164,29 +6100,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6285",
@@ -5197,29 +6139,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "6672",
@@ -5230,29 +6178,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       },
       {
         "code": "8039",
@@ -5263,29 +6217,35 @@
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-03"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-02"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-12-01"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-30"
           },
           {
             "level": "未更新",
             "symbol": "❓",
-            "color": "unknown"
+            "color": "unknown",
+            "date": "2026-11-27"
           }
-        ]
+        ],
+        "today_value": null
       }
     ],
     "super": [],
@@ -5299,32 +6259,38 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "2383",
@@ -5335,32 +6301,38 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "偏強",
-            "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
+          },
+          {
+            "level": "極強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3037",
@@ -5371,32 +6343,38 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3081",
@@ -5407,32 +6385,38 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3105",
@@ -5443,32 +6427,38 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-09-01"
+        "added_date": "2026-09-01",
+        "today_value": null
       },
       {
         "code": "3324",
@@ -5479,68 +6469,80 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "6274",
         "name": "台燿",
         "market": "TWO",
-        "today_strength": "極強",
+        "today_strength": "偏強",
         "stars": [
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "6442",
@@ -5551,68 +6553,80 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "6789",
         "name": "采鈺",
         "market": "TW",
-        "today_strength": "極強",
+        "today_strength": "偏強",
         "stars": [
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "8021",
@@ -5623,32 +6637,38 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "8358",
@@ -5659,32 +6679,38 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "8996",
@@ -5695,32 +6721,38 @@
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "4749",
@@ -5731,32 +6763,38 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "4989",
@@ -5767,32 +6805,38 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "8431",
@@ -5803,32 +6847,38 @@
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "1303",
@@ -5839,32 +6889,38 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
-            "level": "極強",
+            "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-31"
+        "added_date": "2026-08-31",
+        "today_value": null
       },
       {
         "code": "2308",
@@ -5875,32 +6931,38 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "2330",
@@ -5911,32 +6973,38 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3017",
@@ -5947,32 +7015,38 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "偏強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "3189",
@@ -5983,32 +7057,38 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
-          },
-          {
-            "level": "偏強",
-            "symbol": "★",
-            "color": "gold"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-12-01"
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "8046",
@@ -6019,32 +7099,38 @@
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-03"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-02"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-12-01"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-30"
           },
           {
             "level": "中立",
             "symbol": "☆",
-            "color": "neutral"
+            "color": "neutral",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       },
       {
         "code": "2368",
@@ -6055,32 +7141,38 @@
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-12-03"
           },
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-12-02"
           },
           {
             "level": "偏弱",
             "symbol": "★",
-            "color": "dark"
+            "color": "dark",
+            "date": "2026-12-01"
+          },
+          {
+            "level": "偏強",
+            "symbol": "★",
+            "color": "gold",
+            "date": "2026-11-30"
           },
           {
             "level": "極強",
             "symbol": "★",
-            "color": "gold"
-          },
-          {
-            "level": "極強",
-            "symbol": "★",
-            "color": "gold"
+            "color": "gold",
+            "date": "2026-11-27"
           }
         ],
         "warned": false,
         "pinned": true,
-        "added_date": "2026-08-28"
+        "added_date": "2026-08-28",
+        "today_value": null
       }
     ],
     "not_updated": [
